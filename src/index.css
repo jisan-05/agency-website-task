@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+
+
+@layer utilities {
+  .animate-spin-slow {
+    animation: spin 12s linear infinite;
+  }
+
+  @keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+}
+
+/* Custom easing for the progress bars */
+.transition-all {
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Apply to the whole body or a specific container */
+
+
+/* Instead, keep the body default */
+body {
+  cursor: auto;
+}
+/* Optional: Show the pointer again if the custom cursor fails to load */
+.cursor-hover {
+  transform: scale(1.5);
+  background-color: rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+
+@theme {
+  /* Define the Keyframes */
+  @keyframes marquee {
+    from { transform: translateX(0%); }
+    to { transform: translateX(-100%); }
+  }
+
+  /* Define the Animation Utility */
+  --animate-marquee: marquee 60s linear infinite;
+  
+  /* Also adding the slow spin for your 'F' logo here */
+  @keyframes spin-slow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  --animate-spin-slow: spin-slow 12s linear infinite;
+}
+
+@theme {
+  /* Ultra-smooth Bezier curve for hover animations */
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Optional: Make the image look better with a slight overlay */
+.group:hover img {
+  filter: brightness(0.9);
+}
+
+@theme {
+  /* Matching the exact black background from your video */
+  --color-black: #080808;
+  --color-gray-stats: #f3f3f3;
+  
+  /* Smooth scale for images on hover */
+  --ease-in-out-expo: cubic-bezier(0.87, 0, 0.13, 1);
+}
+
+.grainy-bg {
+  position: relative;
+}
+
+.grainy-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.05;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+  animation: spin 8s linear infinite;
+}
+
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin 8s linear infinite;
+}
