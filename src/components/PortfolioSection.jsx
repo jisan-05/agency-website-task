@@ -4,7 +4,7 @@ export const PortfolioSection = () => {
   const projects = [
     { image: "car.png", title: "Aldan Branding", categories: ["Branding", "UX"], year: "2025" },
     { image: "apple.png", title: "Aldan Branding", categories: ["Branding", "Module", "Product", "UX", "Website"], year: "2025" },
-    { image: "https://floka.casethemes.net/wp-content/uploads/2025/05/home1-bg-img3.webp", title: "Aldan Branding", categories: ["Branding", "UX"], year: "2025", fullWidth: true },
+    { image: "image.png", title: "Aldan Branding", categories: ["Branding", "UX"], year: "2025", fullWidth: true },
      { image: "run.png", title: "Aldan Branding", categories: ["Branding", "UX"], year: "2025" },
     { image: "light.png", title: "Aldan Branding", categories: ["Branding", "Module", "Product", "UX", "Website"], year: "2025" },
     

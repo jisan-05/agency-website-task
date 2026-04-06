@@ -3,13 +3,14 @@ import React from 'react';
 const LogoGrid = () => {
   // Using placeholder logos from Logoipsum to match your screenshot
   const logos = [
-    "https://floka.casethemes.net/wp-content/uploads/2025/05/home-1-icon8.svg",
-    "https://floka.casethemes.net/wp-content/uploads/2025/05/home-1-icon9.svg",
-    "https://floka.casethemes.net/wp-content/uploads/2025/05/home-1-icon10.svg",
-    "https://floka.casethemes.net/wp-content/uploads/2025/05/home-1-icon11.svg",
-    "https://floka.casethemes.net/wp-content/uploads/2025/05/home-1-icon12.svg",
-    "https://floka.casethemes.net/wp-content/uploads/2025/05/home-1-icon13.svg",
-    "https://floka.casethemes.net/wp-content/uploads/2025/05/home-1-icon13.svg",
+    "logogrid.png",
+    "logogrid.png",
+    "logogrid.png",
+    "logogrid.png",
+    "logogrid.png",
+    "logogrid.png",
+    "logogrid.png",
+   
   ];
 
   return (

@@ -30,6 +30,7 @@ export const PortfolioCard = ({ image, title, categories, year, isFullWidth = fa
         <img 
           src={image} 
           alt={title}
+          referrerPolicy="no-referrer" 
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
         />
 

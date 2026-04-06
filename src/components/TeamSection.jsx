@@ -5,25 +5,25 @@ const TeamSection = () => {
     {
       name: 'Nicolas K. Ellington',
       role: 'FOUNDER',
-      image: 'https://floka.casethemes.net/wp-content/uploads/2025/06/home1-team-img1-min-450x450.png', // Replace with your image path
+      image: 'meet.png', // Replace with your image path
       social: { facebook: '#', twitter: '#', linkedin: '#' },
     },
     {
       name: 'Carlos E. Ashcroft',
       role: 'CEO',
-      image: 'https://floka.casethemes.net/wp-content/uploads/2025/06/home1-team-img2-min-450x450.png', // Replace with your image path
+      image: 'meet2.png', // Replace with your image path
       social: { facebook: '#', twitter: '#', linkedin: '#' },
     },
     {
       name: 'Leonardo F. Ashton',
       role: 'UX DESIGNER',
-      image: 'https://floka.casethemes.net/wp-content/uploads/2025/06/home1-team-img3-min-450x450.png', // Replace with your image path
+      image: 'meet2.png', // Replace with your image path
       social: { facebook: '#', twitter: '#', linkedin: '#' },
     },
     {
       name: 'Ricardo P. Winslow',
       role: 'UI DESIGNER',
-      image: 'https://floka.casethemes.net/wp-content/uploads/2025/06/home1-team-img4-min-450x450.png', // Replace with your image path
+      image: 'meet.png', // Replace with your image path
       social: { facebook: '#', twitter: '#', linkedin: '#' },
     },
   ];

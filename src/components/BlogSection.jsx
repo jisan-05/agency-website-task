@@ -7,7 +7,7 @@ const BlogSection = () => {
       tag: "WEB3",
       date: "NOV 07, 2025",
       title: "Seamless user interfaces, crafted with intent.",
-      image: "https://floka.casethemes.net/wp-content/uploads/2025/11/home-9-blog-img3-800x800.webp",
+      image: "company.png",
       theme: "dark"
     },
     {
@@ -15,7 +15,7 @@ const BlogSection = () => {
       tag: "WEB3",
       date: "NOV 07, 2025",
       title: "Creative web platforms, designed for growth.",
-      image: "https://floka.casethemes.net/wp-content/uploads/2025/11/home-9-blog-img2-800x800.webp",
+      image: "company.png",
       theme: "light"
     },
     {
@@ -23,7 +23,7 @@ const BlogSection = () => {
       tag: "WEB3",
       date: "NOV 07, 2025",
       title: "Immersive virtual journeys, built with precision",
-      image: "https://floka.casethemes.net/wp-content/uploads/2025/11/home-9-blog-img1-800x800.webp",
+      image: "company.png",
       theme: "dark"
     }
   ];
